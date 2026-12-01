@@ -49,7 +49,7 @@ body {
 }
 
 @media (min-width: 1500px) {
-  .banner-title { font-size: 50px; }
+  .banner-title { font-size: 44px; }
   .banner-desc { font-size: 30px; padding-top: 40px;}
 }
 
